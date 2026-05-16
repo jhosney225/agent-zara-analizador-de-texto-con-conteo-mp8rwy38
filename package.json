@@ -1,0 +1,6 @@
+{
+  "name": "agent-zara-analizador-de-texto-con-conteo-mp8rwy38",
+  "version": "1.0.0",
+  "description": "Proyecto de Zara [Gen1]: analizador de texto con conteo de palabras y estadisticas",
+  "main": "index.js"
+}
